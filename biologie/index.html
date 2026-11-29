@@ -1,0 +1,63 @@
+<!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><title>Lernpaket Biologie: Fische</title>
+<meta name="viewport" content="width=device-width,initial-scale=1"><style>
+:root{--blue:#1f4e9c;--lb:#e8f0fc;--green:#1d7a46;--lg:#e6f5ec;--red:#b3261e;--lr:#fdeceb;--amber:#8a5a00;--la:#fff4d6;--gray:#5f6672}
+*{box-sizing:border-box}
+body{font-family:'Segoe UI',Arial,sans-serif;font-size:16px;line-height:1.5;color:#1b1f27;margin:0;background:#f4f6fa}
+.page{max-width:920px;margin:0 auto;padding:24px 28px;background:#fff}
+h1{color:var(--blue);margin:0 0 4px;font-size:28px}
+h2{color:var(--blue);border-bottom:3px solid var(--blue);padding-bottom:3px;margin:28px 0 10px;font-size:21px;break-after:avoid}
+h3{margin:18px 0 6px;font-size:17px;color:#223;break-after:avoid}
+.sub{color:var(--gray);margin-bottom:14px}
+.box{border-left:5px solid var(--blue);background:var(--lb);padding:8px 14px;margin:10px 0;border-radius:4px;break-inside:avoid}
+.box.g{border-color:var(--green);background:var(--lg)}
+.box.r{border-color:var(--red);background:var(--lr)}
+.box.a{border-color:#d9a400;background:var(--la)}
+.box b.t{display:block;margin-bottom:2px}
+ul{margin:4px 0;padding-left:22px}li{margin:3px 0}
+ol.tasks{padding-left:0;list-style:none;counter-reset:t;margin:6px 0}
+ol.tasks>li{counter-increment:t;margin:0 0 10px;padding:6px 8px 6px 38px;position:relative;border-bottom:1px dotted #cbd2de;break-inside:avoid}
+ol.tasks>li::before{content:counter(t) ")";position:absolute;left:6px;font-weight:700;color:var(--blue)}
+.tag{display:inline-block;font-size:11px;background:#fff0c2;color:var(--amber);border-radius:10px;padding:0 8px;margin-left:4px;vertical-align:middle;font-weight:600}
+.pts{float:right;font-size:12px;color:var(--gray);margin-left:6px;font-weight:600}
+.lines{margin-top:4px}.lines i{display:block;height:30px;border-bottom:1px solid #b3bccc}
+.drawbox{border:1.5px dashed #9aa6bb;border-radius:6px;margin-top:6px}
+.solhead{color:var(--green);font-weight:700;font-size:13px;margin-top:6px}
+.sol{background:var(--lg);border-radius:4px;padding:6px 10px;margin-top:2px}
+table.t{border-collapse:collapse;margin:8px 0;break-inside:avoid;width:100%}
+table.t td,table.t th{border:1px solid #aab4c5;padding:4px 10px;text-align:left;vertical-align:top}
+table.t th{background:var(--lb)}
+table.fill td{height:36px}
+table.plan td:first-child{white-space:nowrap}
+svg.fig{display:block;margin:8px auto;max-width:100%;width:620px;height:auto;background:#fafbfd;border:1px solid #dfe4ee;border-radius:8px;break-inside:avoid}
+.sol svg.fig{width:420px}
+.flow{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:8px 0;break-inside:avoid}
+.flow .st{background:var(--lb);border:2px solid var(--blue);border-radius:8px;padding:6px 10px;flex:1 1 140px;text-align:center;font-size:14.5px}
+.flow .ar{color:var(--red);font-weight:700;font-size:18px}
+.nav a{display:inline-block;margin:4px 8px 4px 0;padding:9px 15px;background:var(--blue);color:#fff;text-decoration:none;border-radius:6px;font-weight:600}
+.nav a.alt{background:var(--green)}
+.pb{break-before:page}
+.ok{color:var(--green);font-weight:700}
+td.ck{text-align:center;width:64px}td.ck input{width:22px;height:22px}
+button{font:inherit;cursor:pointer;border:0;border-radius:7px;padding:8px 16px;background:var(--blue);color:#fff;font-weight:600}
+button.grn{background:var(--green)}
+button.sec{background:#fff;color:var(--blue);border:2px solid var(--blue)}
+button.big{font-size:18px;padding:12px 22px}
+.btns{margin:20px 0;display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.bar{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:10px;background:var(--lb);border:2px solid var(--blue);border-radius:8px;padding:8px 14px;margin:10px 0}
+.bar .sp{flex:1}
+.bar.warn{background:var(--la);border-color:#d9a400}
+.bar.over{background:var(--lr);border-color:var(--red)}
+.bar.res{background:var(--lg);border-color:var(--green)}
+.bar .score{font-weight:700;font-size:17px;color:var(--green)}
+.tk{border-bottom:1px dotted #cbd2de;padding:10px 0 16px}
+.tq .nr{font-weight:700;color:var(--blue);margin-right:8px}
+.hint{color:var(--gray);font-size:13px;margin:4px 0}
+textarea.ans{width:100%;font:inherit;border:1px solid #b6c1d6;border-radius:6px;padding:8px 10px;resize:vertical}
+textarea[readonly]{opacity:.85}
+.rate{margin-top:8px;font-weight:600}
+.rate select{font:inherit;font-size:16px;padding:2px 6px;border:2px solid var(--green);border-radius:6px}
+@media print{body{background:#fff;font-size:12.5px}.page{padding:0;max-width:none}.nav,.noprint{display:none}h2{margin-top:16px}
+ svg.fig{width:520px}
+ .box,.sol,table.t th,svg.fig,.lines,.flow .st{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+@page{size:A4;margin:13mm 12mm}
+</style></head><body><div class="page"><p class="noprint" style="margin:0 0 10px"><a href="../" style="display:inline-block;padding:6px 12px;border-radius:8px;background:#eef3fb;color:#1f4e9c;font-weight:600;text-decoration:none">🏠 Alle Lernpakete</a></p><h1>🐟 Biologie-Lernpaket: Fische</h1><div class="sub">1. Klasse · Fische, Fortpflanzung, Lebensraum Wasser, Evolution · Test am <b>Mittwoch, 02.12.2026</b> (schriftlich, auf Papier)</div><div class="nav"><a href="Trainer.html">🎮 Trainer</a><a href="Spickzettel.html">📄 Spickzettel</a><a href="Uebungen_Aufgaben.html">✏️ Übungsblätter</a><a class="alt" href="Uebungen_Loesungen.html">✅ Lösungen</a><a href="Probetest.html">📝 Probetest</a><a href="Probetest_Online.html">💻 Probetest am iPad</a><a class="alt" href="Probetest_Loesungen.html">✅ Probetest-Lösungen</a><a class="alt" href="Stoffcheckliste.html">☑️ Stoffcheckliste</a></div><div class="box g"><b class="t">Das ist drin</b><ul><li><b>Spickzettel</b> – der ganze Teststoff in eigenen Worten, mit Fisch-Zeichnung, Zeitstrahl, Stammbaum, Fischtreppe und „Verwechslungsgefahr“.</li><li><b>Trainer</b> – Quiz (46 Fragen), Richtig/Falsch (34), Lückentext (26), Fisch-Körperteile, Fachbegriffe zuordnen, Zeitstrahl und Reihenfolgen, 39 Lernkarten und eine gemischte Prüfung. Funktioniert auch ohne Internet.</li><li><b>Übungsblätter A–E</b> – 48 Aufgaben mit Lösungen.</li><li><b>Probetest</b> – 30 Punkte / 30 Minuten mit Lösungsschlüssel. Ausdrucken oder am iPad – dort gibt es auch einen <b>Zufallstest</b> mit jedes Mal neuen Aufgaben.</li><li><b>Stoffcheckliste</b> – die 8 „Ich kann …“-Ziele und alle 36 Stoffpunkte vom Teststoff-Blatt zum Abhaken.</li></ul></div><h2>Lernplan bis zum Test</h2><table class="t plan"><tr><th>Tag</th><th>Aufgabe</th><th>Zeit</th></tr><tr><td><b>So 29.11.</b><br><small>optional</small></td><td>Spickzettel 1–4 lesen (Körperbau, Kiemen, Schwimmblase, Seitenlinie, Karpfen) · Trainer „Fisch-Körperteile“ + „Lückentext“</td><td>30 min</td></tr><tr><td><b>Mo 30.11.</b></td><td>Spickzettel 5–7 (Fortpflanzung, Gewässer, Mensch) · Blatt A + B + C · Trainer „Fachbegriffe zuordnen“</td><td>45 min</td></tr><tr><td><b>Di 01.12.</b></td><td>Spickzettel 8–10 (Evolution) · Blatt D + E · Trainer „Zeitstrahl und Reihenfolge“ · danach <b>Probetest</b> (30 min) und selbst korrigieren</td><td>60 min</td></tr><tr><td><b>Mi 02.12.</b><br>Testtag</td><td>In der Früh nur „Verwechslungsgefahr“ lesen und 5 Lernkarten · Merktrick <b>5-3-2-1</b> 😊</td><td>10 min</td></tr></table><div class="box a"><b class="t">Tipps für eine gute Note</b><ul><li><b>Schwimmblase = Tiefe</b>, <b>Seitenlinie = Strömung</b> – nicht verwechseln!</li><li>Die Fachbegriffe <b>Rogner, Milchner, Rogen, Milch</b> kommen fast sicher – laut sagen, bis sie sitzen.</li><li>Zu jedem Problem die <b>Lösung</b> wissen: Begradigung → Renaturierung, Kraftwerk → Fischtreppe.</li><li>Zahlen mit dem Merktrick <b>5-3-2-1</b>: 500 · 370 · 250 · 150 Millionen Jahre.</li><li>Bei „Erkläre“-Fragen ganze Sätze schreiben und das <b>Warum</b> dazusagen.</li></ul></div><p style="color:#5f6672;font-size:13px">Grundlage: Teststoff-Blatt, Arbeitsblätter „Fische – Grundlagen“ und „Fortpflanzung und Entwicklung der Fische“, Heft und die besprochenen Buchseiten (S. 36–41). Alle Texte sind eigene Zusammenfassungen. Lehrplan Biologie und Umweltbildung, 1. Klasse (BGBl. II Nr. 1/2023): Gemeinsamkeiten und Verwandtschaft der Wirbeltiere, Vielfalt und Angepasstheit in Körperbau und Verhalten, Wechselbeziehungen im Lebensraum.</p></div></body></html>
